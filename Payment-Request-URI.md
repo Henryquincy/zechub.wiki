@@ -1,7 +1,7 @@
-**### Payment Request URI's**
+**### **### Payment Request URI's****
 Payment Request URI's, as proposed in the Zcash Improvement Proposal ZIP-0321, are a standardized method for encoding payment information in a URI format. This facilitates the creation of dynamic QR codes, allowing users to easily make payments by scanning the code with their cryptocurrency wallet.
 
-# Dynamic QR Codes
+# ****Dynamic QR Codes****
 Dynamic QR codes are QR codes that can contain changing information, such as payment requests. In the context of cryptocurrency payments, dynamic QR codes generated using Payment Request URI's allow for seamless transactions, enabling users to specify payment details such as the recipient address, amount, and optional metadata.
 
 # **Use Cases for Payment Requests**
